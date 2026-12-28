@@ -5,7 +5,7 @@ permalink: /privacy/
 
 # We Love Privacy Policy
 
-**Effective date:** [Month Day, Year]
+**Draft — not yet in effect.** This policy describes We Love as it is being built. It will take effect when the app first becomes available for testing, and the effective date will be added here then.
 
 We Love is a private iPhone app for two people, a couple, to decide together on things to buy and do. It is made by [Your name] ("we", "us"). This policy explains what happens to your information when you use We Love.
 
