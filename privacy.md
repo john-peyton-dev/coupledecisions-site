@@ -25,7 +25,7 @@ On your iPhone, We Love keeps a local copy so the app works offline. It is prote
 
 ## Signing in
 
-You sign in with **Sign in with Apple**. We Love uses the identifier Apple provides to recognize you. We Love does not store your email address. Your display name is the one you type in the app, and you can change it at any time.
+You sign in with **Sign in with Apple**. We Love uses the identifier Apple provides to recognize you. We Love does not store your email address. Your display name is the one you type in the app, and you can change it at any time.  If you choose to share your name through Sign in with Apple, We Love uses it only to suggest your display name during setup; you can change it there or later in Account.
 
 ## Pairing with your partner
 
