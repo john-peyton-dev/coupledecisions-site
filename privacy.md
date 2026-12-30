@@ -52,25 +52,4 @@ To help find and fix problems, We Love keeps a diagnostic log. It records techni
 
 - **Where it's kept:** your log is written on your iPhone and copied into your own iCloud area for your partnership. Like everything you share in the app, **your partner can read your log, and you can read theirs.**
 - **How it reaches us:** only when you or your partner tap "Send diagnostic log" on the Account screen. This opens an email, which you can review before sending, containing **both partners' logs**, so we can see both sides of a problem. Nothing is ever sent automatically.
-- **How we use it:** only to find and fix problems with We Love. We don't use it to identify you, for advertising, or for tracking, and we don't sell or share it. We'll delete a log you sent on request.
-
-Separately, if you have turned on Apple's "Share With App Developers" in iOS Settings, Apple may share crash and performance reports with us. That sharing is controlled by Apple and by your iOS settings.
-
-## Deleting your information
-
-- **Permanently deleting a proposal** (from History, by the person who proposed it) removes every word written on it, for both partners: its content, its messages and both reflections.
-- **Unpairing** disconnects you and your partner. Nothing is deleted: what you added stays in your own iCloud, and what your partner added stays in theirs. If the two of you pair again, whoever sends the invite, your shared history returns.
-- **Delete my account** (on the Account screen) deletes everything you added, in every partnership, from your iCloud, including your diagnostic log, so your partner no longer sees it. It also deletes your settings and the app's copy on your phone, and signs you out. Your partner keeps what they added.
-- Because We Love has no server, it can't revoke Sign in with Apple for you. To stop using Sign in with Apple with We Love, go to iOS Settings, tap your name, then Sign-In & Security, then Sign in with Apple.
-
-## Children
-
-We Love is meant for adult couples and is not directed at children under 13.
-
-## Changes to this policy
-
-If we change this policy, we'll update this page and its effective date. If a change affects how your information is handled, we'll also mention it in the app's update notes.
-
-## Contact
-
-Questions about this policy or your privacy: **support@coupledecisions.com**
+- **How we use it:** only to find and fix problems with
