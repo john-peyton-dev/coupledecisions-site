@@ -11,13 +11,16 @@ We Love is a private iPhone app for two people, a couple, to decide together on 
 
 ## The short version
 
-- **We don't collect your data.** We Love has no servers of its own. We can't see your proposals, messages, reflections, photos or anything else you put in the app.
-- **Your data stays in Apple's iCloud**, shared only between you and your partner.
+- **We don't see what you and your partner add.** We Love has no servers of its own. We can't see your proposals, messages, reflections, photos or anything else you put in the app.
+- **What you add stays in your own iCloud**, shared only with your partner.
+- **The only thing we ever receive is a diagnostic log, and only if you or your partner choose to send it.** It contains no content, just technical information to help us fix problems.
 - **There are no ads, analytics or tracking**, and no third-party code that sends data anywhere.
 
 ## Where your information is kept
 
-Everything you and your partner add to We Love (proposals, links and their previews, messages, reflections, your display name and your profile photo) is stored using Apple's iCloud (CloudKit), in a private shared space that only the two of you can open. Apple enforces that access. The shared space lives in the iCloud account of the partner who sent the invite, and it counts toward that person's iCloud storage.
+Everything you add to We Love (proposals, links and their previews, messages, reflections, your display name and your profile photo) is stored in **your own iCloud account**, using Apple's iCloud (CloudKit). For each partnership, you have your own private area in your iCloud, shared with your partner so they can read it, but only you can change it. Your partner's additions are stored in their own iCloud in the same way. The app shows the two together as one conversation.
+
+What you add counts toward your own iCloud storage. If you pair with someone new later, that partnership gets its own separate area, so your history with one partner never mixes with another.
 
 All of this content is stored in CloudKit's encrypted fields and assets. It never leaves Apple's infrastructure, and we can never read it. If you have turned on Apple's **Advanced Data Protection** for iCloud, this content is end-to-end encrypted, so not even Apple can read it. We Love supports Advanced Data Protection but does not require it. Without it (Apple's standard data protection), your content is still encrypted in transit and at rest, but Apple holds the keys, which is also what allows Apple to help you recover your data.
 
@@ -25,11 +28,11 @@ On your iPhone, We Love keeps a local copy so the app works offline. It is prote
 
 ## Signing in
 
-You sign in with **Sign in with Apple**. We Love uses the identifier Apple provides to recognize you. We Love does not store your email address. Your display name is the one you type in the app, and you can change it at any time.  If you choose to share your name through Sign in with Apple, We Love uses it only to suggest your display name during setup; you can change it there or later in Account.
+You sign in with **Sign in with Apple**. We Love uses the identifier Apple provides to recognize you. We Love does not ask for or store your email address. If you choose to share your name through Sign in with Apple, We Love uses it only to suggest your display name during setup; you can change your display name at any time.
 
 ## Pairing with your partner
 
-To pair, one partner sends an invite through Apple's sharing screen. Apple's own sharing screens may show the sender's Apple Account email address to the person invited. This is part of Apple's system and the app can't change it, so the app tells you before you send an invite. We Love itself never shows or stores anyone's email address.
+To pair, one partner sends an invite through Apple's sharing screen, and the other accepts it. The two phones then finish setting up on their own, so each of you can read what the other adds. Apple's own sharing screens may show the sender's Apple Account email address to the person invited, and may describe the invite as one where "people you choose can edit". These are part of Apple's system and the app can't change them, so the app tells you before you send an invite. We Love itself never shows or stores anyone's email address.
 
 Your partner can see your display name and profile photo, and everything the two of you share in the app.
 
@@ -43,15 +46,21 @@ Where your iPhone supports it, We Love uses Apple's on-device language model to 
 
 We Love sends notifications through Apple's iCloud and push notification services. Notifications never include anything you or your partner wrote. For example, they say "Your partner posted a message", never the message itself. You can turn notification groups on or off in the app, and turn notifications off entirely in iOS Settings.
 
-## The diagnostic log
+## The diagnostic log (the only data we receive)
 
-To help find problems, We Love keeps a small diagnostic log on your iPhone. It records technical events, such as error codes and the type of record involved, and never anything you or your partner wrote: no titles, messages, names or photos. It stays on your phone unless you choose to send it, using "Send diagnostic log" on the Account screen, which opens an email you can review before sending. If you send it, we use it only to fix problems with the app, and we will delete it on request.
+To help find and fix problems, We Love keeps a diagnostic log. It records technical events only, such as error codes, the type of record involved, when something happened, and the state of your iCloud connection. It **never** contains anything you or your partner wrote or added: no titles, messages, names or photos.
+
+- **Where it's kept:** your log is written on your iPhone and copied into your own iCloud area for your partnership. Like everything you share in the app, **your partner can read your log, and you can read theirs.**
+- **How it reaches us:** only when you or your partner tap "Send diagnostic log" on the Account screen. This opens an email, which you can review before sending, containing **both partners' logs**, so we can see both sides of a problem. Nothing is ever sent automatically.
+- **How we use it:** only to find and fix problems with We Love. We don't use it to identify you, for advertising, or for tracking, and we don't sell or share it. We'll delete a log you sent on request.
+
+Separately, if you have turned on Apple's "Share With App Developers" in iOS Settings, Apple may share crash and performance reports with us. That sharing is controlled by Apple and by your iOS settings.
 
 ## Deleting your information
 
-- **Permanently deleting a proposal** (from History, by the person who proposed it) removes every word written on it: its content, its messages and both reflections, for both partners.
-- **Unpairing** disconnects both partners. The shared history stays in the iCloud account of the partner who sent the original invite, and returns if that partner invites the same person again.
-- **Delete my account** (on the Account screen) deletes your profile, your settings and the app's copy on your phone, and signs you out. If you sent the original invite, your shared space, and with it the couple's history, is deleted for both partners. If you joined by accepting an invite, your name and photo are removed, but the messages, reflections and proposals you wrote stay in the shared history in your partner's iCloud, the way sent messages stay with the person who received them.
+- **Permanently deleting a proposal** (from History, by the person who proposed it) removes every word written on it, for both partners: its content, its messages and both reflections.
+- **Unpairing** disconnects you and your partner. Nothing is deleted: what you added stays in your own iCloud, and what your partner added stays in theirs. If the two of you pair again, whoever sends the invite, your shared history returns.
+- **Delete my account** (on the Account screen) deletes everything you added, in every partnership, from your iCloud, including your diagnostic log, so your partner no longer sees it. It also deletes your settings and the app's copy on your phone, and signs you out. Your partner keeps what they added.
 - Because We Love has no server, it can't revoke Sign in with Apple for you. To stop using Sign in with Apple with We Love, go to iOS Settings, tap your name, then Sign-In & Security, then Sign in with Apple.
 
 ## Children
