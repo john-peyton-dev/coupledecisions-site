@@ -26,6 +26,8 @@ All of this content is stored in CloudKit's encrypted fields and assets. It neve
 
 On your iPhone, We Love keeps a local copy so the app works offline. It is protected by iOS file protection, so it is encrypted while your phone is locked. Unsent drafts stay on the device where you typed them.
 
+If you turn on **Require Face ID** in the app's Account screen, We Love asks iOS to check your Face ID (or your iPhone passcode) before it opens. The check is done entirely by iOS; We Love never sees or stores your face data or your passcode.
+
 ## Signing in
 
 You sign in with **Sign in with Apple**. We Love uses the identifier Apple provides to recognize you. We Love does not ask for or store your email address. If you choose to share your name through Sign in with Apple, We Love uses it only to suggest your display name during setup; you can change your display name at any time.
@@ -51,5 +53,27 @@ We Love sends notifications through Apple's iCloud and push notification service
 To help find and fix problems, We Love keeps a diagnostic log. It records technical events only, such as error codes, the type of record involved, when something happened, and the state of your iCloud connection. It **never** contains anything you or your partner wrote or added: no titles, messages, names or photos.
 
 - **Where it's kept:** your log is written on your iPhone and copied into your own iCloud area for your partnership. Like everything you share in the app, **your partner can read your log, and you can read theirs.**
-- **How it reaches us:** only when you or your partner tap "Send diagnostic log" on the Account screen. This opens an email, which you can review before sending, containing **both partners' logs**, so we can see both sides of a problem. Nothing is ever sent automatically.
-- **How we use it:** only to find and fix problems with
+- **How it reaches us:** only when you or your partner tap "Send diagnostic log" in the app. This opens an email, which you can review before sending, containing **both partners' logs**, so we can see both sides of a problem. Nothing is ever sent automatically.
+- **How we use it:** only to find and fix problems with We Love, including replying to you about the problem. Because a log arrives in an email from the sender's own address, we treat the logs in it as linked to the two of you. We don't use them for advertising or tracking, and we don't sell or share them. We'll delete a log you sent on request.
+
+Separately, if you have turned on Apple's "Share With App Developers" in iOS Settings, Apple may share crash and performance reports with us. That sharing is controlled by Apple and by your iOS settings.
+
+## Deleting your information
+
+- **Deleting the app from your phone doesn't delete your data.** What you added stays in your iCloud, and your pairing stays active, so reinstalling We Love brings it back. To delete your data, use **Delete my account** on the Account screen.
+- **Permanently deleting a proposal** (from History, by the person who proposed it) removes every word written on it, for both partners: its content, its messages and both reflections.
+- **Unpairing** disconnects you and your partner. Nothing is deleted: what you added stays in your own iCloud, and what your partner added stays in theirs. If the two of you pair again, whoever sends the invite, your shared history returns.
+- **Delete my account** (on the Account screen, available whether or not you're paired) deletes everything you added, in every partnership, from your iCloud, including your diagnostic log, so your partner no longer sees it. It also deletes your settings and the app's copy on your phone, and signs you out. Your partner keeps what they added.
+- Because We Love has no server, it can't revoke Sign in with Apple for you. To stop using Sign in with Apple with We Love, go to iOS Settings, tap your name, then Sign-In & Security, then Sign in with Apple.
+
+## Children
+
+We Love is meant for adult couples and is not directed at children under 13.
+
+## Changes to this policy
+
+If we change this policy, we'll update this page and its effective date. If a change affects how your information is handled, we'll also mention it in the app's update notes.
+
+## Contact
+
+Questions about this policy or your privacy: **support@coupledecisions.com**
