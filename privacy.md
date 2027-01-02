@@ -42,6 +42,8 @@ Your partner can see your display name and profile photo, and everything the two
 
 When you add a link, your iPhone visits that web page once to capture its title and a small picture, and saves them with the proposal or message. When your partner views it, their phone shows the saved preview and does not contact the website. A website is only contacted again if someone taps the link, which opens it in Apple's Safari view.
 
+**Show link thumbnails.** If you'd rather not have pictures from links appear on your screen, for example when someone might see your phone, turn off **Show link thumbnails** on the Account screen. Links then show their titles without pictures, on your phone only. The switch changes what your phone displays; it doesn't stop previews from being captured and saved with a link, and it doesn't change what your partner's phone shows. Your partner has the same switch.
+
 Where your iPhone supports it, We Love uses Apple's on-device language model to shorten a link's page title into a simple name. This happens entirely on your phone; nothing is sent anywhere.
 
 ## Notifications
@@ -64,7 +66,7 @@ Separately, if you have turned on Apple's "Share With App Developers" in iOS Set
 - **Permanently deleting a proposal** (from History, by the person who proposed it) removes every word written on it, for both partners: its content, its messages and both reflections.
 - **Unpairing** disconnects you and your partner. Nothing is deleted: what you added stays in your own iCloud, and what your partner added stays in theirs. If the two of you pair again, whoever sends the invite, your shared history returns.
 - **Delete my account** (on the Account screen, available whether or not you're paired) deletes everything you added, in every partnership, from your iCloud, including your diagnostic log, so your partner no longer sees it. It also deletes your settings and the app's copy on your phone, and signs you out. Your partner keeps what they added.
-- Because We Love has no server, it can't revoke Sign in with Apple for you. To stop using Sign in with Apple with We Love, go to iOS Settings, tap your name, then Sign-In & Security, then Sign in with Apple.
+- Because We Love has no server, it can't revoke Sign in with Apple for you. To stop using Sign in with Apple with We Love, go to iOS Settings, tap your name, then Sign in with Apple, and choose We Love.
 
 ## Children
 
